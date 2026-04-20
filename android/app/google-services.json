@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "141489751099",
+    "project_id": "psychoapp-3de44",
+    "storage_bucket": "psychoapp-3de44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141489751099:android:5f51f7e9de83f01767081e",
+        "android_client_info": {
+          "package_name": "com.codeurplus.psycho_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIA4scQvASyyi4HUV-PQ0ReR60Xqo-CyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

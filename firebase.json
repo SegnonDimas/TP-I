@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "psychoapp-3de44",
+          "appId": "1:141489751099:android:5f51f7e9de83f01767081e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "psychoapp-3de44",
+          "configurations": {
+            "android": "1:141489751099:android:5f51f7e9de83f01767081e",
+            "web": "1:141489751099:web:2ae8fe33297c4b9e67081e",
+            "windows": "1:141489751099:web:24aed92830c81cc067081e"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
